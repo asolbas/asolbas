@@ -1,5 +1,5 @@
 ### About me 
-My name is Ana Solbas and I'm a biotechnologist, computational biologist and Data Science MSc student at the Universidad Nacional de Educación a Distancia (UNED).  
+My name is Ana Solbas and I'm a biotechnologist, computational biologist and PhD researcher at the Spanish National Cancer Research Center (CNIO).  
 - 😄 Pronouns: she/her
 - 🔭 I’m currently working on projects related with data science, health and bioinformatics.
 - 📫 How to reach me: ana.solbas12@gmail.com
